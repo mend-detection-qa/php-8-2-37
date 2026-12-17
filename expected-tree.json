@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.2",
+  "pm": "composer",
+  "pm_version_tested": "2.6",
+  "pm_version_under_test": "php@8.2.37",
+  "source_file": "/opt/qa-detection-agents/output/_call-c33ff1e8d344/composer/config-platform-override-20261217-220657/composer.json",
+  "root": {
+    "name": "qa-detection/platform-php-8-2-37",
+    "version": "0.0.0",
+    "dependencies": [
+      "monolog/monolog",
+      "symfony/polyfill-mbstring",
+      "mockery/mockery"
+    ]
+  },
+  "packages": {
+    "hamcrest/hamcrest-php": {
+      "version": "2.0.1",
+      "source": "registry",
+      "source_detail": {
+        "reference": "8c3d0a3f6af734494ad8f6fbbee0ba92422859f3",
+        "source_url": "https://github.com/hamcrest/hamcrest-php.git",
+        "dist_url": "https://api.github.com/repos/hamcrest/hamcrest-php/zipball/8c3d0a3f6af734494ad8f6fbbee0ba92422859f3",
+        "repository": "packagist",
+        "replace": {
+          "cordoval/hamcrest-php": "*",
+          "davedevelopment/hamcrest-php": "*",
+          "kodova/hamcrest-php": "*"
+        }
+      },
+      "group": "dev",
+      "extras_activating_this": [],
+      "marker": null,
+      "dependencies": []
+    },
+    "mockery/mockery": {
+      "version": "1.6.7",
+      "source": "registry",
+      "source_detail": {
+        "reference": "0cc058854b3195ba21dc6b1f7b1f60f4ef3a9c06",
+        "source_url": "https://github.com/mockery/mockery.git",
+        "dist_url": "https://api.github.com/repos/mockery/mockery/zipball/0cc058854b3195ba21dc6b1f7b1f60f4ef3a9c06",
+        "repository": "packagist"
+      },
+      "group": "dev",
+      "extras_activating_this": [],
+      "marker": null,
+      "dependencies": [
+        "hamcrest/hamcrest-php"
+      ]
+    },
+    "monolog/monolog": {
+      "version": "3.5.0",
+      "source": "registry",
+      "source_detail": {
+        "reference": "c915e2634718dbc8a4a15c61b0e62e7a44e14448",
+        "source_url": "https://github.com/Seldaek/monolog.git",
+        "dist_url": "https://api.github.com/repos/Seldaek/monolog/zipball/c915e2634718dbc8a4a15c61b0e62e7a44e14448",
+        "repository": "packagist",
+        "provide": {
+          "psr/log-implementation": "3.0.0"
+        }
+      },
+      "group": "main",
+      "extras_activating_this": [],
+      "marker": null,
+      "dependencies": [
+        "psr/log"
+      ]
+    },
+    "psr/log": {
+      "version": "3.0.0",
+      "source": "registry",
+      "source_detail": {
+        "reference": "fe5ea303b0887d5caefd3d431c3e61ad47037001",
+        "source_url": "https://github.com/php-fig/log.git",
+        "dist_url": "https://api.github.com/repos/php-fig/log/zipball/fe5ea303b0887d5caefd3d431c3e61ad47037001",
+        "repository": "packagist"
+      },
+      "group": "main",
+      "extras_activating_this": [],
+      "marker": null,
+      "dependencies": []
+    },
+    "symfony/polyfill-mbstring": {
+      "version": "1.28.0",
+      "source": "registry",
+      "source_detail": {
+        "reference": "42292d99c55abe617799667f454222c54c60e229",
+        "source_url": "https://github.com/symfony/polyfill-mbstring.git",
+        "dist_url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/42292d99c55abe617799667f454222c54c60e229",
+        "repository": "packagist",
+        "provide": {
+          "ext-mbstring": "*"
+        }
+      },
+      "group": "main",
+      "extras_activating_this": [],
+      "marker": null,
+      "dependencies": []
+    }
+  },
+  "project_metadata": {
+    "groups": [
+      "main",
+      "dev"
+    ]
+  },
+  "warnings": [
+    "Platform packages (php, ext-json, ext-mbstring, ext-ctype, lib-pcre) are excluded from the tree by design; config.platform overrides (php 8.2.37) do not alter resolved packages."
+  ]
+}
